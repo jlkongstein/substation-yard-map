@@ -1,6 +1,21 @@
 {
-  "last_updated": "2026-11-09",
+  "last_updated": "2026-11-16",
   "changelog": [
+    {
+      "date": "2026-11-16",
+      "summary": "News scan: 1 article(s) matched to platforms, 16 unmatched relevant article(s).",
+      "changes": [
+        {
+          "ids": [
+            "ijmuiden-ver-beta",
+            "ijmuiden-ver-gamma",
+            "nederwiek-2"
+          ],
+          "description": "News: TenneT's Onshore Link for Three New Dutch Offshore Wind Areas Nearing Completion",
+          "url": "https://www.offshorewind.biz/2026/11/11/tennets-onshore-link-for-three-new-dutch-offshore-wind-areas-nearing-completion"
+        }
+      ]
+    },
     {
       "date": "2026-11-09",
       "summary": "News scan: 3 article(s) matched to platforms, 11 unmatched relevant article(s).",
