@@ -1,6 +1,64 @@
 {
-  "last_updated": "2026-11-16",
+  "last_updated": "2026-11-23",
   "changelog": [
+    {
+      "date": "2026-11-23",
+      "summary": "News scan: 8 article(s) matched to platforms, 15 unmatched relevant article(s).",
+      "changes": [
+        {
+          "ids": [
+            "formosa-4"
+          ],
+          "description": "News: DNV Certifies Formosa 4 Offshore Wind Turbine Foundation Design",
+          "url": "https://www.offshorewind.biz/2026/11/23/dnv-certifies-formosa-4-offshore-wind-turbine-foundation-design"
+        },
+        {
+          "ids": [
+            "bc-wind"
+          ],
+          "description": "News: Kansai Electric Power to Acquire 40 Pct Stake in Ocean Winds’ Polish Offshore Wind Project",
+          "url": "https://www.offshorewind.biz/2026/11/20/kansai-electric-power-to-acquire-40-pct-stake-in-ocean-winds-polish-offshore-wind-project"
+        },
+        {
+          "ids": [
+            "bc-wind"
+          ],
+          "description": "News: Windar Inks Turbine Tower Supply Deal for BC-Wind as Project’s First Monopiles Arrive at Świnoujście Port",
+          "url": "https://www.offshorewind.biz/2026/11/19/windar-inks-turbine-tower-supply-deal-for-bc-wind-as-projects-first-monopiles-arrive-at-swinoujscie-port"
+        },
+        {
+          "ids": [
+            "baltyk-2",
+            "baltyk-3"
+          ],
+          "description": "News: SPIE to Acquire Polish Power Engineering Company",
+          "url": "https://www.offshorewind.biz/2026/11/18/spie-to-acquire-polish-power-engineering-company"
+        },
+        {
+          "ids": [
+            "baltyk-2",
+            "baltyk-3"
+          ],
+          "description": "News: Searenergy to Carry Out Hook-Up and Commissioning of Bałtyk 2 & 3 Offshore Substations",
+          "url": "https://www.offshorewind.biz/2026/11/18/searenergy-to-carry-out-hook-up-and-commissioning-of-baltyk-2-and-3-offshore-substations"
+        },
+        {
+          "ids": [
+            "lanwin2"
+          ],
+          "description": "News: Smulders to Build Jacket Foundation for TenneT's LanWin Beta Offshore Platform",
+          "url": "https://www.offshorewind.biz/2026/11/17/smulders-to-build-jacket-foundation-for-tennets-lanwin-beta-offshore-platform"
+        },
+        {
+          "ids": [
+            "baltyk-2",
+            "baltyk-3"
+          ],
+          "description": "News: Equinor, Polenergia Pick Searenergy for 1.44 GW Poland Wind",
+          "url": "https://offshorewindfarmprojects.com/europe/equinor-and-polenergia-award-searenergy-poland-hook-up-contract-for-1-440-mw-baltyk-2-and-3-offshore-wind-projects-in-poland"
+        }
+      ]
+    },
     {
       "date": "2026-11-16",
       "summary": "News scan: 1 article(s) matched to platforms, 16 unmatched relevant article(s).",
