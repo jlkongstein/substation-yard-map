@@ -1,6 +1,40 @@
 {
-  "last_updated": "2026-11-23",
+  "last_updated": "2026-11-30",
   "changelog": [
+    {
+      "date": "2026-11-30",
+      "summary": "News scan: 5 article(s) matched to platforms, 1 unmatched relevant article(s).",
+      "changes": [
+        {
+          "ids": [
+            "ijmuiden-ver-beta"
+          ],
+          "description": "News: Fincantieri's Vard Tapped for EIB-UniCredit Offshore Wind Financing Scheme",
+          "url": "https://www.oedigital.com/news/544605-fincantieri-s-vard-tapped-for-eib-unicredit-offshore-wind-financing-scheme"
+        },
+        {
+          "ids": [
+            "ijmuiden-ver-beta"
+          ],
+          "description": "News: NKT Starts Cable Production for Dutch IJmuiden Ver Beta Grid Link",
+          "url": "https://www.oedigital.com/news/544554-nkt-starts-cable-production-for-dutch-ijmuiden-ver-beta-grid-link"
+        },
+        {
+          "ids": [
+            "ijmuiden-ver-beta"
+          ],
+          "description": "News: Entrion Wind Secures SEM-REV Demo Slot for FRP Monopile Foundation",
+          "url": "https://offshorewindfarmprojects.com/europe/entrion-wind-secures-sem-rev-demo-slot-frp-monopile-foundation-in-france"
+        },
+        {
+          "ids": [
+            "ijmuiden-ver-beta"
+          ],
+          "description": "News: TECO Secures Fengmiao II Onshore Substation EPC Contract",
+          "url": "https://offshorewindfarmprojects.com/asia-pacific/teco-secures-fengmiao-ii-onshore-substation-epc-contract-passing-3-gw-portfolio"
+        }
+      ]
+    },
     {
       "date": "2026-11-23",
       "summary": "News scan: 8 article(s) matched to platforms, 15 unmatched relevant article(s).",
