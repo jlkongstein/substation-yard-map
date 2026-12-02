@@ -1,6 +1,20 @@
 {
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-02",
   "changelog": [
+    {
+      "date": "2026-12-02",
+      "summary": "News scan: 1 article(s) matched to platforms.",
+      "changes": [
+        {
+          "ids": [
+            "ijmuiden-ver-beta",
+            "balwin4"
+          ],
+          "description": "News: Jan De Nul's Record-Breaking Cable Layer Sets Sail for First Assignment",
+          "url": "https://www.oedigital.com/news/544628-jan-de-nul-s-record-breaking-cable-layer-sets-sail-for-first-assignment"
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "summary": "News scan: 5 article(s) matched to platforms, 1 unmatched relevant article(s).",
