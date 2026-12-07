@@ -77,6 +77,12 @@
         "title": "Jan De Nul's Record-Breaking Cable Layer Sets Sail for First Assignment",
         "url": "https://www.oedigital.com/news/544628-jan-de-nul-s-record-breaking-cable-layer-sets-sail-for-first-assignment",
         "auto": true
+      },
+      {
+        "date": "2026-12-04",
+        "title": "Van Oord Wraps Up Secondary Structures Installation at Baltica 2",
+        "url": "https://www.oedigital.com/news/544793-van-oord-wraps-up-secondary-structures-installation-at-baltica-2",
+        "auto": true
       }
     ],
     "updated": "2026-10-23",
@@ -1762,6 +1768,19 @@
         "title": "Baker Hughes to Supply Subsea Production Systems for Cronos Field off Cyprus",
         "url": "https://www.oedigital.com/news/543957-baker-hughes-to-supply-subsea-production-systems-for-cronos-field-off-cyprus",
         "auto": true
+      },
+      {
+        "date": "2026-12-04",
+        "title": "Van Oord Wraps Up Secondary Structures Installation at Baltica 2",
+        "url": "https://www.oedigital.com/news/544793-van-oord-wraps-up-secondary-structures-installation-at-baltica-2",
+        "auto": true,
+        "also": [
+          {
+            "title": "Baltica 2 Secondary Structures Fitted on All 111 Foundations",
+            "url": "https://offshorewindfarmprojects.com/europe/baltica-2-secondary-structures-fitted-on-all-111-foundations-van-oord-delivers-on-schedule",
+            "date": "2026-12-02"
+          }
+        ]
       }
     ],
     "updated": "2026-10-23",

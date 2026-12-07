@@ -1,6 +1,20 @@
 {
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-07",
   "changelog": [
+    {
+      "date": "2026-12-07",
+      "summary": "News scan: 2 article(s) matched to platforms, 3 unmatched relevant article(s).",
+      "changes": [
+        {
+          "ids": [
+            "ijmuiden-ver-beta",
+            "baltica-2"
+          ],
+          "description": "News: Van Oord Wraps Up Secondary Structures Installation at Baltica 2",
+          "url": "https://www.oedigital.com/news/544793-van-oord-wraps-up-secondary-structures-installation-at-baltica-2"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "summary": "News scan: 1 article(s) matched to platforms.",
