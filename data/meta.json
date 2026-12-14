@@ -1,6 +1,36 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-14",
   "changelog": [
+    {
+      "date": "2026-12-14",
+      "summary": "News scan: 3 article(s) matched to platforms, 3 unmatched relevant article(s).",
+      "changes": [
+        {
+          "ids": [
+            "ijmuiden-ver-beta",
+            "ijmuiden-ver-gamma",
+            "nederwiek-2"
+          ],
+          "description": "News: Seatrium Charters Two Jack-Up Barges for TenneT's 2GW Grid Projects",
+          "url": "https://www.oedigital.com/news/544991-seatrium-charters-two-jack-up-barges-for-tennet-s-2gw-grid-projects"
+        },
+        {
+          "ids": [
+            "baltyk-2",
+            "baltyk-3"
+          ],
+          "description": "News: Equinor, Polenergia Install Offshore Substation at Bałtyk 2 Wind Farm (Video)",
+          "url": "https://www.oedigital.com/news/544963-equinor-polenergia-install-offshore-substation-at-ba-tyk-2-wind-farm-video"
+        },
+        {
+          "ids": [
+            "formosa-4"
+          ],
+          "description": "News: Taiwan's 495 MW Formosa 4 Wind Farm Finishes Two-Duct Landfall Drilling",
+          "url": "https://offshorewindfarmprojects.com/asia-pacific/taiwans-495-mw-formosa-4-wind-farm-finishes-two-duct-landfall-drilling-after-five-months"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "summary": "News scan: 2 article(s) matched to platforms, 3 unmatched relevant article(s).",
