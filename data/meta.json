@@ -1,6 +1,22 @@
 {
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-21",
   "changelog": [
+    {
+      "date": "2026-12-21",
+      "summary": "News scan: 1 article(s) matched to platforms, 5 unmatched relevant article(s).",
+      "changes": [
+        {
+          "ids": [
+            "baltyk-2",
+            "baltyk-3",
+            "baltica-2",
+            "bc-wind"
+          ],
+          "description": "News: Palfinger Wins 26-Crane Order for Poland's 390 MW BC-Wind",
+          "url": "https://offshorewindfarmprojects.com/europe/palfinger-secures-order-for-26-pf-160-cranes-for-390-mw-bc-wind-farm-in-poland-s-baltic-sea"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "summary": "News scan: 3 article(s) matched to platforms, 3 unmatched relevant article(s).",
